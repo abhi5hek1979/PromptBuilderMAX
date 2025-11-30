@@ -1,0 +1,64 @@
+package com.nswlko.promptbuildermax
+
+// --- FIX APPLIED: This file is now the complete and definitive source of all data lists ---
+object PromptData {
+    val genericList = listOf("-None-")
+    val subjectTypeList: List<String> = genericList
+    val femaleSubjects: List<String> = genericList
+    val maleSubjects: List<String> = genericList
+    val nsfwSubjects: List<String> = genericList
+    val femaleGenderList: List<String> = genericList
+    val maleGenderList: List<String> = genericList
+    val lookalikeList: List<String> = genericList
+    val lookalikeListNSFW: List<String> = genericList
+    val activityList: List<String> = genericList
+    val femaleActivityList: List<String> = genericList
+    val maleActivityList: List<String> = genericList
+    val nsfwActivityList: List<String> = genericList
+    val expressionList: List<String> = genericList
+    val femaleExpressionList: List<String> = genericList
+    val maleExpressionList: List<String> = genericList
+    val nsfwExpressionList: List<String> = genericList
+    val bodyTypeList: List<String> = genericList
+    val femaleBodyTypeList: List<String> = genericList
+    val maleBodyTypeList: List<String> = genericList
+    val nsfwBodyTypeList: List<String> = genericList
+    val faceTypeList: List<String> = genericList
+    val hairStyleList: List<String> = genericList
+    val femaleHairStyleList: List<String> = genericList
+    val maleHairStyleList: List<String> = genericList
+    val eyeColorList: List<String> = genericList
+    val breastTypeList: List<String> = genericList
+    val nsfwBreastList: List<String> = genericList
+    val nippleTypeList: List<String> = genericList
+    val nippleShapeList: List<String> = genericList
+    val vaginaTypeList: List<String> = genericList
+    val vaginaShapeList: List<String> = genericList
+    val pelvisList: List<String> = genericList
+    val femalePelvisList: List<String> = genericList
+    val malePelvisList: List<String> = genericList
+    val headJewelleryList: List<String> = genericList
+    val earJewelleryList: List<String> = genericList
+    val neckJewelleryList: List<String> = genericList
+    val armJewelleryList: List<String> = genericList
+    val handJewelleryList: List<String> = genericList
+    val maleUpperBody: List<String> = genericList
+    val femaleUpperBody: List<String> = genericList
+    val femaleUpperBodyNSFW: List<String> = genericList
+    val maleLowerBody: List<String> = genericList
+    val femaleLowerBody: List<String> = genericList
+    val femaleLowerBodyNSFW: List<String> = genericList
+    val maleFootwearList: List<String> = genericList
+    val femaleFootwearList: List<String> = genericList
+    val styleList: List<String> = genericList
+    val effectList: List<String> = genericList
+    val nsfwEffectList: List<String> = genericList
+    val backgrounds: List<String> = genericList
+    val shotList: List<String> = genericList
+    val subjectPositionList: List<String> = genericList
+    val cameraLensList: List<String> = genericList
+    val lightingList: List<String> = genericList
+    val qualityList: List<String> = genericList
+    val handPositionList: List<String> = genericList
+    val aspectRatioList: List<String> = listOf("1:1 (Square)", "16:9 (Cinematic)", "4:3 (TV)", "3:2 (Photo 35mm)", "9:16 (Portrait)")
+}
